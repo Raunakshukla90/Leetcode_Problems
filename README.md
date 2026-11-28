@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Raunakshukla90/tuf/tree/master/0278-first-bad-version) |
+| [0374-guess-number-higher-or-lower](https://github.com/Raunakshukla90/tuf/tree/master/0374-guess-number-higher-or-lower) |
 | [0441-arranging-coins](https://github.com/Raunakshukla90/tuf/tree/master/0441-arranging-coins) |
 | [0633-sum-of-square-numbers](https://github.com/Raunakshukla90/tuf/tree/master/0633-sum-of-square-numbers) |
 | [0875-koko-eating-bananas](https://github.com/Raunakshukla90/tuf/tree/master/0875-koko-eating-bananas) |
@@ -520,6 +521,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Raunakshukla90/tuf/tree/master/0278-first-bad-version) |
+| [0374-guess-number-higher-or-lower](https://github.com/Raunakshukla90/tuf/tree/master/0374-guess-number-higher-or-lower) |
 ## Bidirectional Search
 |  |
 | ------- |
