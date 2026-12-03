@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Raunakshukla90/tuf/tree/master/0005-longest-palindromic-substring) |
+| [0070-climbing-stairs](https://github.com/Raunakshukla90/tuf/tree/master/0070-climbing-stairs) |
 | [0120-triangle](https://github.com/Raunakshukla90/tuf/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Raunakshukla90/tuf/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Raunakshukla90/tuf/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Raunakshukla90/tuf/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Raunakshukla90/tuf/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Raunakshukla90/tuf/tree/master/0013-roman-to-integer) |
+| [0070-climbing-stairs](https://github.com/Raunakshukla90/tuf/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/Raunakshukla90/tuf/tree/master/0204-count-primes) |
 | [0441-arranging-coins](https://github.com/Raunakshukla90/tuf/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Raunakshukla90/tuf/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -601,4 +603,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1631-path-with-minimum-effort](https://github.com/Raunakshukla90/tuf/tree/master/1631-path-with-minimum-effort) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Raunakshukla90/tuf/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
