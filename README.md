@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Raunakshukla90/tuf/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0486-predict-the-winner](https://github.com/Raunakshukla90/tuf/tree/master/0486-predict-the-winner) |
 | [0542-01-matrix](https://github.com/Raunakshukla90/tuf/tree/master/0542-01-matrix) |
+| [0598-range-addition-ii](https://github.com/Raunakshukla90/tuf/tree/master/0598-range-addition-ii) |
 | [0766-toeplitz-matrix](https://github.com/Raunakshukla90/tuf/tree/master/0766-toeplitz-matrix) |
 | [0875-koko-eating-bananas](https://github.com/Raunakshukla90/tuf/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/Raunakshukla90/tuf/tree/master/0877-stone-game) |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/Raunakshukla90/tuf/tree/master/0486-predict-the-winner) |
 | [0492-construct-the-rectangle](https://github.com/Raunakshukla90/tuf/tree/master/0492-construct-the-rectangle) |
 | [0504-base-7](https://github.com/Raunakshukla90/tuf/tree/master/0504-base-7) |
+| [0598-range-addition-ii](https://github.com/Raunakshukla90/tuf/tree/master/0598-range-addition-ii) |
 | [0633-sum-of-square-numbers](https://github.com/Raunakshukla90/tuf/tree/master/0633-sum-of-square-numbers) |
 | [0780-reaching-points](https://github.com/Raunakshukla90/tuf/tree/master/0780-reaching-points) |
 | [0836-rectangle-overlap](https://github.com/Raunakshukla90/tuf/tree/master/0836-rectangle-overlap) |
