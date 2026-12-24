@@ -199,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Raunakshukla90/tuf/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/Raunakshukla90/tuf/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/Raunakshukla90/tuf/tree/master/0204-count-primes) |
+| [0319-bulb-switcher](https://github.com/Raunakshukla90/tuf/tree/master/0319-bulb-switcher) |
 | [0343-integer-break](https://github.com/Raunakshukla90/tuf/tree/master/0343-integer-break) |
 | [0441-arranging-coins](https://github.com/Raunakshukla90/tuf/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Raunakshukla90/tuf/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -633,4 +634,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Raunakshukla90/tuf/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Raunakshukla90/tuf/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
